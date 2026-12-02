@@ -1,0 +1,21 @@
+student_id,name,gender,course,math,science,english,attendance
+S001,Aarav Sharma,Male,BCA,88,92,79,95
+S002,Diya Patel,Female,BBA,72,65,81,88
+S003,Rohan Verma,Male,BSc,35,42,38,62
+S004,Ananya Iyer,Female,BCA,95,89,91,98
+S005,Kabir Singh,Male,BCom,58,61,70,80
+S006,Ishita Reddy,Female,BSc,81,85,77,91
+S007,Arjun Nair,Male,BBA,29,33,45,55
+S008,Meera Joshi,Female,BCom,67,72,69,85
+S009,Vihaan Gupta,Male,BCA,76,80,72,90
+S010,Saanvi Das,Female,BSc,90,94,88,97
+S011,Aditya Rao,Male,BCom,44,39,50,70
+S012,Kavya Menon,Female,BBA,83,78,86,93
+S013,Reyansh Kumar,Male,BSc,61,58,64,78
+S014,Priya Bose,Female,BCA,38,35,41,60
+S015,Dev Malhotra,Male,BBA,70,74,68,84
+S016,Nisha Kapoor,Female,BCom,92,87,90,96
+S017,Yash Agarwal,Male,BCA,55,60,52,75
+S018,Tara Pillai,Female,BSc,48,52,58,82
+S019,Karan Mehta,Male,BCom,25,30,35,50
+S020,Riya Sinha,Female,BBA,79,83,75,89

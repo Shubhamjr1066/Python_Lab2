@@ -1,0 +1,25 @@
+order_id,date,product,category,region,quantity,unit_price
+O1001,2026-01-05,Laptop,Electronics,North,2,55000
+O1002,2026-01-08,Office Chair,Furniture,South,5,4500
+O1003,2026-01-12,Smartphone,Electronics,East,4,18000
+O1004,2026-01-15,Notebook,Stationery,West,50,40
+O1005,2026-01-20,Desk,Furniture,North,3,8000
+O1006,2026-02-02,Headphones,Electronics,South,10,2500
+O1007,2026-02-06,Pen Pack,Stationery,East,80,60
+O1008,2026-02-10,Laptop,Electronics,West,1,55000
+O1009,2026-02-14,Bookshelf,Furniture,East,2,6500
+O1010,2026-02-18,Smartphone,Electronics,North,6,18000
+O1011,2026-02-25,Notebook,Stationery,South,100,40
+O1012,2026-03-03,Office Chair,Furniture,West,4,4500
+O1013,2026-03-07,Headphones,Electronics,North,8,2500
+O1014,2026-03-11,Desk,Furniture,South,2,8000
+O1015,2026-03-15,Pen Pack,Stationery,North,60,60
+O1016,2026-03-19,Laptop,Electronics,East,3,55000
+O1017,2026-03-23,Bookshelf,Furniture,North,1,6500
+O1018,2026-03-28,Smartphone,Electronics,South,5,18000
+O1019,2026-04-02,Notebook,Stationery,East,70,40
+O1020,2026-04-06,Office Chair,Furniture,East,6,4500
+O1021,2026-04-10,Headphones,Electronics,West,12,2500
+O1022,2026-04-14,Desk,Furniture,West,4,8000
+O1023,2026-04-18,Pen Pack,Stationery,South,90,60
+O1024,2026-04-22,Laptop,Electronics,South,2,55000
